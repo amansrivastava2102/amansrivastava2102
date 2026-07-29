@@ -18,7 +18,7 @@
       <img height="200" alt="Avatar photo of Aman" src="REPLACE_WITH_YOUR_AVATAR_IMAGE_URL" alt="Avatar photo of Aman">
   </div>
   <div align=center>
-      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=VT323&size=35&duration=3500&pause=300&color=6A0572&center=true&vCenter=true&width=500&lines=Hey%2C+I+am+Aman;Welcome+to+My+GitHub+Profile;Student+%7C+Web+Dev+%26+Software+Testing;Gym+Rat;Guitarist+%26+Bassist;CS%3AGO+and+Brawlhalla+Lover;AI+%26+System+Design+Enthusiast;Cubing+and+Singing+too%21" alt="Typing SVG" /></a>
+      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=VT323&size=35&duration=3500&pause=300&color=6A0572&center=true&vCenter=true&width=500&lines=Hey%2C+I+am+Aman;Hey+I+am+Aman;Student+%7C+Web+Dev+%26+Software+Testing;PoweBuilder;Guitarist+%26+Bassist;CS%3AGO+and+Brawlhalla;AI+%26+System+Design+Enthusiast;Cubing+and+Singing+too%21" alt="Typing SVG" /></a>
   </div>
 </div>
 
